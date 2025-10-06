@@ -111,3 +111,16 @@ POST /api/mocks/generateData — genera e inserta users y pets
 
 Se compartieron cada uno de los endpoints de la coleccion de postman para efectuar las pruebas.
 
+Detalle del archivo .ENV
+
+# Servidor
+PORT=8080
+NODE_ENV=development
+
+# Base de datos
+MONGO_URL="mongodb+srv://Admin:Whole_356@cluster0.zekbrev.mongodb.net/baseadoptme?retryWrites=true&w=majority&appName=Cluster0"
+
+
+JWT_SECRET=tokenSecretJWT
+JWT_EXPIRES=1h
+
