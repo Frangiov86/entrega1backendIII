@@ -1,7 +1,7 @@
-Adoptmeconmocking — Entrega Nº1 (Mocks). Hecha por Francisco Giovanaz.
+# Adoptmeconmocking — Entrega Nº1 (Mocks). Hecha por Francisco Giovanaz.
 
 
-Estructura con agregados.
+# Estructura con agregados.
 
 src/
 ├─ app.js
@@ -37,7 +37,7 @@ src/
 ├─ logger.js # ← NUEVO winston + addLogger para ver en consola powershell eventos efectuados.
 └─ uploader.js
 
-1) Router mocks.router.js bajo /api/mocks
+# 1) Router mocks.router.js bajo /api/mocks
 
 Ruta base: /api/mocks
 
@@ -49,7 +49,7 @@ GET /api/mocks/mockingusers → Genera 50 usuarios mock (no persiste) con format
 
 POST /api/mocks/generateData → Genera e inserta en base de datos users y pets según body.
 
-2) Módulo de Mocking — Usuarios
+# 2) Módulo de Mocking — Usuarios
 
 Archivo: src/mocks/usuarios.mock.js
 
